@@ -14,15 +14,16 @@
 - Chore - 코드 수정, 내부 파일 수정
 - Remove - 코드, 파일 삭제  
 - Fix - 버그 수정  
-- Docs - 문서 수정 (README나 WIKI 등)
+- Docs - 문서 수정 (README 등)
 - Style - 코드 스타일 수정  
 - Refactor - 디자인 패턴, 아키텍쳐 등 리팩토링  
 - Test - 테스팅 코드 작성  
 - Setting - UI, 기능 외의 설정 파일 추가 / 수정  
-- Release - Appstore 배포 시 태그 커밋
+- Release - Appstore 배포
 
 ## 커밋 메시지 예시
 ```
 [Feat] #16 - 엄청난 기능 구현
 [Fix] #23 - 큰일 날뻔한 버그 수정
+[Release] version 1.0.0
 ```
