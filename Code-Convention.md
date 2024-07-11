@@ -2,6 +2,8 @@
 - 100자 이내
 
 ## 들여쓰기
+<img width="821" alt="image" src="https://github.com/honghoker/DDD11-SClass-iOS/assets/50417461/5d409099-fa2a-419f-b9e9-3d80cded9361">
+
 - 2 space
 
 ## 네이밍
