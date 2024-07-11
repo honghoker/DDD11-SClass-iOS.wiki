@@ -18,7 +18,7 @@
 - Style - 코드 스타일 수정  
 - Refactor - 디자인 패턴, 아키텍쳐 등 리팩토링  
 - Test - 테스팅 코드 작성  
-- Setting - UI, 기능 외의 설정 파일 추가 / 수정  
+- Setting - UI, 기능 외의 설정 파일 추가, 수정  
 - Release - Appstore 배포
 
 ## 커밋 메시지 예시
