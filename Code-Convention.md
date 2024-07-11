@@ -7,18 +7,18 @@
 - 2 space
 
 ## 네이밍
-약어를 지양하고 명확한 이름 사용합니다.
+약어를 지양하고 명확한 이름을 사용합니다.
 - UpperCamelCase
-  - 클래스
-  - 구조체
-  - 열거형
-  - Extension
-  - Protocol
+  - class
+  - struct
+  - enum
+  - extension
+  - protocol
 
 - lowerCamelCase
-  - 변수
-  - 메소드
-  - 파라미터
+  - property
+  - function
+  - parameter
 
 ## MARK
 - Mark 기준 위 아래는 빈줄
