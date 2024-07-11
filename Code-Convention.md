@@ -17,3 +17,34 @@
   - 변수
   - 메소드
   - 파라미터
+
+## MARK
+- Mark 기준 위 아래는 빈줄
+```swift
+
+// MARK: - Message
+
+func test() {
+
+}
+
+
+```
+
+## import
+- 알파벳 순으로 정렬
+```swift
+
+// UI 프레임워크
+import SwiftUI
+
+// 모듈
+import Core
+import DesignSystem
+
+// 서드파티
+import ComposableArchitecture
+import Kingfisher
+
+```
+
