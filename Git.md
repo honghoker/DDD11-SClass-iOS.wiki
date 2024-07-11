@@ -4,3 +4,25 @@
 - release: TestFlight에 배포하기 위한 최종 테스트와 버그 수정을 위한 브랜치
 - feature: 새로운 기능 개발을 위한 브랜치
 - hotfix: App Store에 배포된 앱의 긴급 버그 수정을 위한 브랜치
+
+## 브랜치 네이밍
+- feature/이슈번호
+
+## 커밋 메세지
+Feat - 새로운 기능 추가  
+Add - 라이브러리 추가, 에셋 추가  
+Chore - 코드 수정, 내부 파일 수정 메인 기능과는 거리가 먼 추가  
+Remove - 코드, 파일 삭제  
+Fix - 버그 수정  
+Docs - 문서 수정(README나 WIKI 등)
+Style - 코드 스타일 수정  
+Refactor - 디자인 패턴, 아키텍쳐 등 리팩토링  
+Test - 테스팅 코드 작성  
+Setting - UI, 기능 외의 설정 파일 추가 / 수정  
+Release - Appstore 배포 시 태그 커밋
+
+## 커밋 메시지 예시
+```
+[Feat] #16 - 엄청난 기능 구현
+[Fix] #23 - 큰일 날뻔한 버그 수정
+```
