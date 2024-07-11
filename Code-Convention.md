@@ -6,19 +6,20 @@
 
 - 2 space
 
-## 네이밍
-약어를 지양하고 명확한 이름을 사용합니다
-- UpperCamelCase
-  - class
-  - struct
-  - enum
-  - extension
-  - protocol
+## 네이밍 규칙
+### 약어를 지양하고 명확한 이름을 사용해요  
 
-- lowerCamelCase
-  - property
-  - function
-  - parameter
+**UpperCamelCase**
+- class
+- struct
+- enum
+- extension
+- protocol
+
+**lowerCamelCase**
+- property
+- function
+- parameter
 
 ## MARK
 - Mark 기준 위 아래는 빈줄
