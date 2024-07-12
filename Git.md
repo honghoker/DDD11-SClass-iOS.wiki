@@ -28,7 +28,7 @@
 | Style       | 코드 스타일 수정 (기능 변경 없음) |
 | Refactor    | 코드 리팩토링 (기능 변경 없음) |
 | Test        | 테스트 코드 작성 |
-| Config      | 설정 파일 추가 또는 수정 |
+| Setting      | 설정 파일 추가 또는 수정 |
 | Release     | App Store 배포 |
 
 ### 커밋 메시지 규칙
